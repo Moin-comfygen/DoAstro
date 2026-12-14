@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>DoAstro Prototype Hub</title>
+<meta name="claude:search" content="Launcher page for the DoAstro astrology app prototypes. One place to open the customer mobile app, the astrologer mobile app and the admin web panel, with suggested walkthrough steps and sign-in hints. Navy and violet space theme with light and dark modes.">
+<style>
+:root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);--bg:#F4F5FB;--card:#fff;--ink:#0B1033;--mut:#5A6080;--line:#E3E5F0;--acc:#4F3FD0;--hero:#0B1033;--gold:#E0A83A}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0A0D24;--card:#121637;--ink:#EDEFFF;--mut:#A5AAD0;--line:#262B55;--acc:#9A8DFF;--hero:#060819}}
+:root[data-theme="dark"]{--bg:#0A0D24;--card:#121637;--ink:#EDEFFF;--mut:#A5AAD0;--line:#262B55;--acc:#9A8DFF;--hero:#060819}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Inter,system-ui,-apple-system,"Segoe UI",sans-serif;line-height:1.5}
+.hero{background:var(--hero);color:#fff;padding:48px 24px 56px;text-align:center;position:relative;overflow:hidden}
+.hero svg{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.hero h1{margin:0;font-size:34px;position:relative}.hero p{margin:8px auto 0;max-width:560px;color:#C9CDEE;position:relative}
+.wrap{max-width:1000px;margin:-28px auto 0;padding:0 20px 40px;position:relative}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px;display:flex;flex-direction:column;gap:8px}
+.card h2{margin:0;font-size:19px}.tag{font-size:12px;color:var(--acc);font-weight:700;text-transform:uppercase;letter-spacing:.04em}
+.card p{margin:0;color:var(--mut);font-size:14px}.hint{font-size:13px;border-top:1px solid var(--line);padding-top:8px;margin-top:auto}
+.btn{display:inline-block;background:#4F3FD0;color:#fff;text-decoration:none;font-weight:600;border-radius:12px;padding:12px 16px;text-align:center;min-height:44px}
+.btn:focus-visible,a:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.btn.o{background:transparent;color:var(--acc);border:1px solid var(--acc)}
+h3{margin:28px 0 8px;font-size:17px}
+ol{padding-left:20px;margin:0}li{margin-bottom:6px;color:var(--mut)}li b{color:var(--ink)}
+.note{background:var(--card);border:1px solid var(--line);border-left:4px solid var(--gold);border-radius:12px;padding:14px 16px;font-size:14px;color:var(--mut);margin-top:24px}
+.more{display:flex;gap:10px;flex-wrap:wrap}
+</style>
+</head>
+<body>
+<header class="hero">
+<svg aria-hidden="true"><circle cx="12%" cy="30%" r="2" fill="#E0A83A"/><circle cx="85%" cy="22%" r="2" fill="#fff"/><circle cx="70%" cy="70%" r="1.5" fill="#B9BEE0"/><circle cx="25%" cy="75%" r="1.5" fill="#fff"/><circle cx="92%" cy="80%" r="2" fill="#E0A83A"/></svg>
+<h1>DoAstro Prototype Hub</h1>
+<p>One place to open all three clickable prototypes. All data is sample data and resets when you refresh.</p>
+</header>
+<main class="wrap">
+<div class="grid">
+<section class="card"><span class="tag">Mobile app</span><h2>Customer app</h2><p>Onboarding, horoscope, Kundli, matching, Panchang, astrologer chat and call with billing, wallet, reports, remedies and more.</p><a class="btn" href="https://claude.ai/artifact/JCCcNaaxX8pHkJuonQqEnm" target="_blank" rel="noopener noreferrer">Open customer app</a><div class="hint">Start: pick a language, enter any 10-digit number, use any 4-digit code, or tap Continue as guest.</div></section>
+<section class="card"><span class="tag">Mobile app</span><h2>Astrologer app</h2><p>Application and KYC, going online, accepting requests, live session with client Kundli, earnings, payouts, reviews and schedule.</p><a class="btn" href="https://claude.ai/artifact/Jo3rv2vGUrCs8b91dyD3Pa" target="_blank" rel="noopener noreferrer">Open astrologer app</a><div class="hint">Start: tap Skip: I am an approved astrologer, then switch the Online toggle on Home.</div></section>
+<section class="card"><span class="tag">Web panel</span><h2>Admin panel</h2><p>Dashboard, users, astrologer approvals, consultations, payments and payouts, content, campaigns, pricing, support, analytics and roles.</p><a class="btn" href="https://claude.ai/artifact/6yK17vkJzMzmXLDVTqfWfz" target="_blank" rel="noopener noreferrer">Open admin panel</a><div class="hint">Start: choose a role and tap Sign in. Use the View as menu to compare roles.</div></section>
+</div>
+<h3>Suggested end-to-end walkthrough</h3>
+<ol>
+<li><b>Admin:</b> open Astrologers, review an application, verify PAN and approve.</li>
+<li><b>Astrologer app:</b> skip login, go online and wait for a request or tap Simulate incoming request.</li>
+<li><b>Customer app:</b> sign up, open Consult, start a free first chat, then end it and rate.</li>
+<li><b>Customer app:</b> open Wallet, recharge a pack and pay.</li>
+<li><b>Astrologer app:</b> check Earnings and request a payout.</li>
+<li><b>Admin:</b> open Payments, then Payouts, and approve it. Check the audit log under Roles and audit.</li>
+</ol>
+<div class="note"><b>Note:</b> the three prototypes are separate pages and do not share data. An action in one does not appear in another. Links work for the account that published them; use Share on each artifact so teammates can open them.</div>
+<h3>Related documents</h3>
+<div class="more"><a class="btn o" href="https://claude.ai/artifact/9SymWYaYb7559yX3Nykppi" target="_blank" rel="noopener noreferrer">Functional requirements (FRD)</a><a class="btn o" href="https://claude.ai/artifact/EY8rJg1ZgAyPYhz42m7aZU" target="_blank" rel="noopener noreferrer">Static design canvas</a></div>
+</main>
+</body>
+</html>
